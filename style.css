@@ -50,6 +50,14 @@ a {
 img {
   display: block;
   max-width: 100%;
+  height: auto;
+}
+
+/* 見出しが1文字だけ次の行に残らないよう、行の長さをそろえる */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
 }
 
 h1,
@@ -290,7 +298,7 @@ footer nav a {
 
 /* セクション */
 .section {
-  padding-block: clamp(48px, 7vw, 80px);
+  padding-block: clamp(40px, 5.5vw, 64px);
 }
 
 .section--tint {
