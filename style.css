@@ -721,6 +721,64 @@ dialog::backdrop {
   text-decoration: underline;
 }
 
+/* キービジュアル内の活動エリア表示 */
+.hero-area {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  color: var(--green-dark);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.hero-area .icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+/* プライバシーポリシーなど、文章中心のページ */
+.policy {
+  max-width: 760px;
+}
+
+.policy h1 {
+  margin-bottom: 20px;
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+}
+
+.policy h2 {
+  margin: 40px 0 10px;
+  font-size: 1.15rem;
+}
+
+.section .policy p,
+.section .policy h2 + p {
+  margin-top: 8px;
+  color: var(--ink);
+}
+
+.section .policy .policy-date {
+  margin-top: 40px;
+  color: var(--muted);
+}
+
+.policy ul {
+  margin: 8px 0;
+  padding-left: 1.4em;
+}
+
+.policy li + li {
+  margin-top: 4px;
+}
+
+.policy-date {
+  margin-top: 40px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 /* ---------- 4. タブレット（900px以下） ---------- */
 
 @media (max-width: 900px) {
