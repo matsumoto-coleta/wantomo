@@ -1,7 +1,8 @@
 # わんとも 静的Webサイト
 
 ## 起動
-index.html をブラウザで開くか、フォルダ内で `python3 -m http.server 8000` を実行し http://localhost:8000 を開いてください。
+フォルダ内で `python3 -m http.server 8000` を実行し http://localhost:8000 を開いてください。
+アイコンを外部ファイル（assets/icons.svg）から読み込んでいるため、index.html をダブルクリックで直接開くと（file://）Chrome ではアイコンが表示されません。
 
 ## ページ
 - index.html: TOP
@@ -19,3 +20,23 @@ HTML/CSS/JavaScriptのみ。外部ライブラリ・ビルド不要。画像は�
 ## v2 更新内容
 自宅交流・レクチャー、預かり条件、貸出品・実費準備品、生活ルール、報告と緊急対応を反映。3日以上の費用負担の起算日、夏季室温、報告回数、留守番上限等は未確定のため個別案内としています。LINE URLは config.js に設定してください。
 # wantomo
+
+## アイコン
+アイコンは assets/icons.svg にまとめています。HTMLからは次のように ID を指定して参照します。
+
+```html
+<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#paw"/></svg>
+```
+
+使用できる ID: paw, home, shield-check, id-card, heart, document, calendar, first-aid, phone, layers, map-pin, message
+
+## v3 更新内容
+- HTML/CSSを整形し、アイコンを assets/icons.svg に共通化。
+- サブタイトルを「犬と人をやさしくつなぐ、非営利サービス」に変更。ヘッダーメニューから「トップ」を削除（ロゴがトップへのリンク）。
+- ご利用の流れを4ステップ（利用申請 → 承認 → 初回お散歩 → 信頼関係の構築）に統一。お散歩より先は「実績に応じて短期預かり（日帰り〜数日など、期間応相談）も相談」という位置づけにし、長期預かり・自宅交流の独立した記載は削除。
+- サービス紹介は「何ができるか」、ご利用の流れは「流れ・必要なもの・お預かり時の準備物とお願い」に役割を分離。
+
+## v4 更新内容（デザイン調整）
+- フォントに Google Fonts の Zen Maru Gothic を使用（各HTMLの `<head>` で読み込み。読み込めない環境では端末の標準フォントで表示）。
+- style.css を全面的に書き直し、冒頭の目次の順（基本設定 → 共通部品 → ページ別 → タブレット → スマホ）に整理。色は `:root` の変数で一括変更可能。
+- 見出し・ボタンの肉球アイコンを削除、カードの塗りを減らし、セクションの余白を拡大。色付きの帯にしたいセクションは `class="section section--tint"` を指定。
