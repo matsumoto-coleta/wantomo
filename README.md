@@ -1,5 +1,18 @@
 # わんとも 静的Webサイト
 
+## 公開前のTODO
+
+終わったら `[ ]` を `[x]` に書き換えてください。
+
+### 必須
+- [ ] LINE公式アカウントの友だち追加URLを `config.js` の `lineUrl` に設定する（未設定だと「準備中」と表示される）
+- [ ] Cloudflare Pages で公開する（プリセットなし、ビルドコマンドは空、出力ディレクトリは `/`）
+- [ ] 公開URLが決まったら、4つのHTMLの `<head>` にある `og:image` のコメントを外し、URLを書き換える
+
+### できれば
+- [ ] 事故やケガの際の責任範囲（免責）を一言書く
+- [ ] 公開後、スマホ実機とLINEでのシェア表示（タイトル・説明・画像）を確認する
+
 ## 起動
 フォルダ内で `python3 -m http.server 8000` を実行し http://localhost:8000 を開いてください。
 アイコンを外部ファイル（assets/icons.svg）から読み込んでいるため、index.html をダブルクリックで直接開くと（file://）Chrome ではアイコンが表示されません。
@@ -8,6 +21,7 @@
 - index.html: TOP
 - service.html: サービス紹介
 - flow.html: ご利用の流れ
+- privacy.html: プライバシーポリシー
 
 ## LINE設定
 config.js の `lineUrl` に実際のLINE公式アカウントの友だち追加URL（https://lin.ee/...）を設定してください。未設定時は準備中ダイアログが表示されます。
